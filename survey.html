@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>비대면 진료 신청</title>
+  <title>슬림환 내원 예약 안내</title>
   <link rel="stylesheet" href="css/style.css">
   <style>
     body {
@@ -68,15 +68,26 @@
 <body>
   <div class="standalone-survey-wrapper">
     <div class="survey-header">
-      <h2 class="survey-title">슬림환 비대면 진료 신청</h2>
-      <div class="survey-progress">
-        <div class="progress-bar" id="survey-progress-bar" style="width: 33%;"></div>
-      </div>
+      <h2 class="survey-title">슬림환 내원 예약 안내</h2>
     </div>
 
     <div class="survey-body">
-      <!-- Step 1: Base Info -->
-      <div class="survey-step active" id="survey-step-1">
+      <div class="survey-step active" id="survey-step-closed" style="text-align:center; padding: 32px 8px;">
+        <div style="font-size:2.8rem; margin-bottom:16px;">🏥</div>
+        <h3 style="font-family:var(--font-serif); font-size:1.45rem; color:var(--text-primary); margin-bottom:14px;">비대면 진료 접수가 종료되었습니다</h3>
+        <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:16px;">
+          슬림환은 한의원 내원 진찰 후 개인 체질과 상태에 맞춰 처방해 드리고 있습니다.<br>
+          진료 및 처방을 원하시는 분께서는 아래 카카오톡으로 내원 예약을 문의해 주세요.
+        </p>
+        <p style="color:var(--primary); font-weight:600; font-size:0.95rem; line-height:1.7; background:rgba(14,165,160,0.08); padding:14px 16px; border-radius:10px; margin-bottom:28px;">
+          ※ 멀리서 오시는 환자분께서는 출발 전 예약 가능 시간을 꼭 먼저 확인해 주세요.
+        </p>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <a href="http://pf.kakao.com/_kdxdxan/chat" target="_blank" class="btn-primary w-100" style="display:inline-block; text-decoration:none; text-align:center;">💬 카카오톡 내원 예약 문의</a>
+          <a href="index.html#funnel-slimhwan" class="btn-ghost w-100" style="display:inline-block; text-decoration:none; text-align:center;">메인으로 돌아가기</a>
+        </div>
+      </div>
+      <div class="survey-step" id="survey-step-1">
         <div class="form-group">
           <label>성함 <span class="req">*</span></label>
           <input type="text" id="sq-name" class="form-input" required placeholder="예) 홍길동">
