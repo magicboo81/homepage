@@ -1590,9 +1590,7 @@
 
             // Survey Sections & Progress
             const sections = [
-                document.getElementById('section-1'),
-                document.getElementById('section-2'),
-                document.getElementById('section-3')
+                document.getElementById('section-1')
             ];
             let currentSectionIdx = 0;
 
@@ -1660,12 +1658,14 @@
             });
 
             // Prev Button Clicked
-            btnPrev.addEventListener('click', () => {
-                if (currentSectionIdx > 0) {
-                    currentSectionIdx--;
-                    updateSectionVisibility();
-                }
-            });
+            if (btnPrev) {
+                btnPrev.addEventListener('click', () => {
+                    if (currentSectionIdx > 0) {
+                        currentSectionIdx--;
+                        updateSectionVisibility();
+                    }
+                });
+            }
 
             // Next Button Clicked
             btnNext.addEventListener('click', () => {
@@ -1750,23 +1750,16 @@
 
                 // Update progress bar
                 const totalSections = sections.length;
-                const progressPercent = Math.round((currentSectionIdx / (totalSections - 1)) * 100);
+                const progressPercent = totalSections > 1 ? Math.round((currentSectionIdx / (totalSections - 1)) * 100) : 100;
                 document.getElementById('progress-bar').style.width = `${progressPercent}%`;
                 document.getElementById('progress-percent').textContent = `${progressPercent}%`;
 
                 // Update progress step text
-                const stepLabels = [
-                    '1단계: 주관식 수면 습관',
-                    '2단계: 수면 방해 요소 (Q5)',
-                    '3단계: 전반적 평가 및 주간 활동'
-                ];
-                document.getElementById('progress-step-text').textContent = stepLabels[currentSectionIdx];
+                document.getElementById('progress-step-text').textContent = '불면증 심각도 설문 (총 7문항)';
 
                 // Back button visibility
-                if (currentSectionIdx === 0) {
-                    btnPrev.style.visibility = 'hidden';
-                } else {
-                    btnPrev.style.visibility = 'visible';
+                if (btnPrev) {
+                    btnPrev.style.visibility = currentSectionIdx === 0 ? 'hidden' : 'visible';
                 }
 
                 // Next button label
