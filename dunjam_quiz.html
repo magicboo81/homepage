@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>든ː잠 수면 상태 테스트 (PSQI) - 내몸에 온 한방연구소</title>
-    <meta name="description" content="지난 한 달간의 수면 양상을 평가하는 글로벌 표준 척도(PSQI)로 수면 상태를 진단하고 한방 케어 가이드와 보고서를 인쇄하세요.">
+    <title>든ː잠 불면증 심각도 테스트 (ISI-K) - 내몸에 온 한방연구소</title>
+    <meta name="description" content="지난 2주간의 수면 상태를 평가하는 한국판 불면증 심각도 척도(ISI-K)로 수면 건강을 진단하고 한방 케어 가이드와 보고서를 인쇄하세요.">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap');
 
@@ -1177,7 +1177,7 @@
 <body>
     <!-- Print Report Header (Visible only when printing) -->
     <div class="print-header">
-        <h1 style="font-size: 20pt; text-align: center; margin-bottom: 5px; color: #000;">든ː잠 수면 상태 테스트 결과 보고서 (PSQI)</h1>
+        <h1 style="font-size: 20pt; text-align: center; margin-bottom: 5px; color: #000;">든ː잠 불면증 심각도 테스트 결과 보고서 (ISI-K)</h1>
         <p style="text-align: center; font-size: 10pt; color: #666; margin-bottom: 15px;">내몸에 온 한방연구소</p>
         <div class="print-header-meta">
             <div><strong>피검자 성함:</strong> <span id="print-user-name">홍길동</span></div>
@@ -1473,7 +1473,7 @@
                 
                 <div class="severity-scale-container">
                     <div class="severity-scale-header">
-                        <span class="scale-header-title">든ː잠 글로벌 수면 위기 스케일 (PSQI 기준)</span>
+                        <span class="scale-header-title">든ː잠 불면증 심각도 스케일 (ISI-K 기준)</span>
                         <span class="normal-range-info">정상 범위: <strong>5점 이하</strong></span>
                     </div>
                     <div class="severity-bar-wrapper">
@@ -1564,7 +1564,7 @@
 
             <!-- Disclaimer -->
             <p class="disclaimer">
-                본 자가진단(PSQI) 결과는 수면 양상을 평가하기 위한 보조 도구로써 임상적 진단을 내리지 않습니다. 수면 문제가 지속되거나 일상 생활에 심한 지장을 줄 경우 반드시 정신건강의학과나 수면 전문의 등 전문가의 진료를 받으시길 권장합니다.
+                본 자가진단(ISI-K) 결과는 최근 2주간의 수면 상태를 평가하기 위한 보조 도구로써 임상적 진단을 내리지 않습니다. 수면 문제가 지속되거나 일상 생활에 심한 지장을 줄 경우 반드시 전문가의 진료를 받으시길 권장합니다.
             </p>
         </div>
     </div>
@@ -1688,7 +1688,7 @@
                 const shareUrl = window.location.href;
                 if (navigator.share) {
                     navigator.share({
-                        title: '든ː잠 수면 상태 테스트 결과 (PSQI)',
+                        title: '든ː잠 불면증 심각도 테스트 결과 (ISI-K)',
                         text: `${userName}님의 든ː잠 수면 정밀 진단 결과입니다. 여러분도 테스트해 보세요!`,
                         url: shareUrl
                     }).catch(console.error);
